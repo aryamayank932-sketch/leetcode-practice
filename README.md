@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0841-keys-and-rooms) |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1514-path-with-maximum-probability](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1631-path-with-minimum-effort) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1631-path-with-minimum-effort](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1631-path-with-minimum-effort) |
 ## Minimum Spanning Tree
 |  |
