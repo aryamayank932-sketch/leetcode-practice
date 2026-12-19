@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0797-all-paths-from-source-to-target) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0797-all-paths-from-source-to-target) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0684-redundant-connection](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0684-redundant-connection) |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0785-is-graph-bipartite) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1584-min-cost-to-connect-all-points](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1584-min-cost-to-connect-all-points) |
@@ -73,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1514-path-with-maximum-probability](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1514-path-with-maximum-probability) |
 | [1631-path-with-minimum-effort](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1631-path-with-minimum-effort) |
@@ -87,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [1514-path-with-maximum-probability](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1514-path-with-maximum-probability) |
 | [1631-path-with-minimum-effort](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -98,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1514-path-with-maximum-probability](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1584-min-cost-to-connect-all-points) |
@@ -105,10 +111,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1631-path-with-minimum-effort) |
 ## Matrix
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1631-path-with-minimum-effort](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1631-path-with-minimum-effort) |
 ## Minimum Spanning Tree
@@ -127,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1584-min-cost-to-connect-all-points) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
