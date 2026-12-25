@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0213-house-robber-ii) |
 | [0740-delete-and-earn](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0740-delete-and-earn) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0983-minimum-cost-for-tickets](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0983-minimum-cost-for-tickets) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Array
 |  |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0213-house-robber-ii) |
 | [0740-delete-and-earn](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0740-delete-and-earn) |
 | [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
+| [0983-minimum-cost-for-tickets](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0983-minimum-cost-for-tickets) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1514-path-with-maximum-probability](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1584-min-cost-to-connect-all-points) |
