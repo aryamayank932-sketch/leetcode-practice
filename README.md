@@ -100,11 +100,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0198-house-robber) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Array
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0198-house-robber) |
 | [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1514-path-with-maximum-probability](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1514-path-with-maximum-probability) |
