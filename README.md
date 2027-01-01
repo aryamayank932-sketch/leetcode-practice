@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0494-target-sum) |
 | [0740-delete-and-earn](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0740-delete-and-earn) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0879-profitable-schemes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0879-profitable-schemes) |
 | [0983-minimum-cost-for-tickets](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0983-minimum-cost-for-tickets) |
 | [1049-last-stone-weight-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1049-last-stone-weight-ii) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0494-target-sum) |
 | [0740-delete-and-earn](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0740-delete-and-earn) |
 | [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
+| [0879-profitable-schemes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0879-profitable-schemes) |
 | [0983-minimum-cost-for-tickets](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0983-minimum-cost-for-tickets) |
 | [1049-last-stone-weight-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1049-last-stone-weight-ii) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0494-target-sum) |
+| [0879-profitable-schemes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0879-profitable-schemes) |
 | [1049-last-stone-weight-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
@@ -181,5 +184,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0494-target-sum) |
+| [0879-profitable-schemes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0879-profitable-schemes) |
 | [1049-last-stone-weight-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
