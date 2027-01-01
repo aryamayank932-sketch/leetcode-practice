@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0213-house-robber-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0494-target-sum) |
 | [0740-delete-and-earn](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0740-delete-and-earn) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0213-house-robber-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0494-target-sum) |
 | [0740-delete-and-earn](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0740-delete-and-earn) |
 | [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
@@ -165,16 +167,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0091-decode-ways](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0091-decode-ways) |
+| [0474-ones-and-zeroes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0474-ones-and-zeroes) |
 ## Knapsack Problem
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
