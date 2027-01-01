@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0213-house-robber-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0740-delete-and-earn](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0740-delete-and-earn) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0983-minimum-cost-for-tickets](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0983-minimum-cost-for-tickets) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0198-house-robber](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0213-house-robber-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0740-delete-and-earn](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0740-delete-and-earn) |
 | [0778-swim-in-rising-water](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0778-swim-in-rising-water) |
 | [0983-minimum-cost-for-tickets](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0983-minimum-cost-for-tickets) |
@@ -158,4 +160,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0091-decode-ways](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0091-decode-ways) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/aryamayank932-sketch/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
